@@ -299,3 +299,9 @@ section{padding:100px 0;position:relative}
 @media (max-width:560px){.logo .word{font-size:1.3rem}.logo .mark{width:36px;height:36px}.logo small{font-size:.62rem}}
 .contact-actions .btn-primary,.contact-actions .btn-primary:hover{color:var(--ink)}
 .contact-actions .btn-primary:hover{background:#fff}
+
+/* Client logo */
+.logo .logo-img{height:68px;width:auto;display:block}
+.nav.scrolled .logo .logo-img{height:56px}
+.foot-brand .logo .logo-img{height:110px}
+@media (max-width:560px){.logo .logo-img{height:54px}.nav.scrolled .logo .logo-img{height:48px}.foot-brand .logo .logo-img{height:92px}}
